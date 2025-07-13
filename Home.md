@@ -1,1 +1,1 @@
-Welcome to the SpeedMiner wiki!
+# Welcome to the SpeedMiner wiki!
